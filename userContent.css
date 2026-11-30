@@ -224,6 +224,10 @@
         --sidebar-border-color: var(--card-border-color) !important;
     }
 
+    .category {
+        border-radius: 0 !important;
+    }
+
     button {
         border-color: transparent !important;
     }
