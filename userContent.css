@@ -224,8 +224,9 @@
         --sidebar-border-color: var(--card-border-color) !important;
     }
 
-    .category {
-        border-radius: 0 !important;
+    moz-page-nav-button {
+        --page-nav-button-border-radius: 0px !important;
+        --page-nav-button-border-radius-focused: 0px !important;
     }
 
     button {
