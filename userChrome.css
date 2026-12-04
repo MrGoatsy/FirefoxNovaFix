@@ -386,3 +386,7 @@ toolbarseparator.proton-zap::before {
   border-top: none !important;
   background-color: var(--toolbar-background-color) !important;
 }
+
+#tabbrowser-tabs .tabbrowser-tab {
+  padding-inline: 1px !important;
+}
